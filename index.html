@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ти отримав лист! — З днем народження!!!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-stage="1">
+  <!-- Reusable SVG Symbols (Stickers & Arrows) -->
+  <svg class="svg-defs" aria-hidden="true" width="0" height="0" style="position:absolute">
+    <defs>
+      <!-- Gold Wax Seal Gradients -->
+      <radialGradient id="waxGoldOuter" cx="35%" cy="30%" r="70%">
+        <stop offset="0%" stop-color="#fbe18a" />
+        <stop offset="45%" stop-color="#dda133" />
+        <stop offset="85%" stop-color="#a86d16" />
+        <stop offset="100%" stop-color="#7c4b09" />
+      </radialGradient>
+      <radialGradient id="waxGoldInner" cx="40%" cy="35%" r="65%">
+        <stop offset="0%" stop-color="#f5ce68" />
+        <stop offset="55%" stop-color="#cc8d22" />
+        <stop offset="100%" stop-color="#8b540c" />
+      </radialGradient>
+      <linearGradient id="hotPinkBalloon" x1="25%" y1="15%" x2="80%" y2="85%">
+        <stop offset="0%" stop-color="#ff8ec6" />
+        <stop offset="45%" stop-color="#ef4c99" />
+        <stop offset="100%" stop-color="#c72874" />
+      </linearGradient>
+
+      <!-- Pastel Balloon Cluster A (Lavender, Blush Pink, Sky Blue) -->
+      <g id="sticker-balloons-a">
+        <path d="M52 108 C54 132, 64 150, 74 172" stroke="#9b8d8e" stroke-width="1.6" fill="none" />
+        <path d="M90 98 C86 128, 82 148, 74 172" stroke="#9b8d8e" stroke-width="1.6" fill="none" />
+        <path d="M126 112 C112 136, 92 152, 74 172" stroke="#9b8d8e" stroke-width="1.6" fill="none" />
+        <!-- Bow tie on string -->
+        <path d="M74 166 C64 160, 58 168, 66 172 C60 176, 68 180, 74 172 C80 180, 88 176, 82 172 C90 168, 84 160, 74 166 Z" fill="#e59db0" stroke="#c87b90" stroke-width="1" />
+        <!-- Lavender balloon (left) -->
+        <ellipse cx="48" cy="64" rx="28" ry="34" fill="#cfc4e8" stroke="#b3a4d3" stroke-width="1.5" transform="rotate(-12 48 64)" />
+        <ellipse cx="38" cy="50" rx="6" ry="11" fill="#ffffff" opacity="0.45" transform="rotate(-18 38 50)" />
+        <polygon points="50,98 46,105 55,104" fill="#b3a4d3" />
+        <!-- Sky blue balloon (right) -->
+        <ellipse cx="124" cy="68" rx="28" ry="34" fill="#a8cbe4" stroke="#8ab2cf" stroke-width="1.5" transform="rotate(14 124 68)" />
+        <ellipse cx="115" cy="54" rx="6" ry="11" fill="#ffffff" opacity="0.45" transform="rotate(6 115 54)" />
+        <polygon points="122,102 117,109 126,108" fill="#8ab2cf" />
+        <!-- Blush pink balloon (center front) -->
+        <ellipse cx="88" cy="52" rx="30" ry="37" fill="#eec5cc" stroke="#d5a3ac" stroke-width="1.5" />
+        <ellipse cx="77" cy="36" rx="6.5" ry="12" fill="#ffffff" opacity="0.5" transform="rotate(-14 77 36)" />
+        <polygon points="88,89 84,96 92,96" fill="#d5a3ac" />
+      </g>
+
+      <!-- Pastel Balloon Cluster B (Blush Pink, Lavender, Mint Green) -->
+      <g id="sticker-balloons-b">
+        <path d="M46 112 C56 134, 66 150, 76 172" stroke="#9b8d8e" stroke-width="1.6" fill="none" />
+        <path d="M88 100 C84 128, 80 150, 76 172" stroke="#9b8d8e" stroke-width="1.6" fill="none" />
+        <path d="M126 110 C110 134, 92 152, 76 172" stroke="#9b8d8e" stroke-width="1.6" fill="none" />
+        <path d="M76 166 C66 160, 60 168, 68 172 C62 176, 70 180, 76 172 C82 180, 90 176, 84 172 C92 168, 86 160, 76 166 Z" fill="#a6ccb2" stroke="#85b093" stroke-width="1" />
+        <!-- Blush pink (left) -->
+        <ellipse cx="46" cy="68" rx="28" ry="34" fill="#eec5cc" stroke="#d5a3ac" stroke-width="1.5" transform="rotate(-14 46 68)" />
+        <ellipse cx="36" cy="54" rx="6" ry="11" fill="#ffffff" opacity="0.48" transform="rotate(-18 36 54)" />
+        <polygon points="48,102 44,109 53,108" fill="#d5a3ac" />
+        <!-- Mint green (right) -->
+        <ellipse cx="124" cy="66" rx="28" ry="34" fill="#bdd8c4" stroke="#98bb9f" stroke-width="1.5" transform="rotate(14 124 66)" />
+        <ellipse cx="115" cy="52" rx="6" ry="11" fill="#ffffff" opacity="0.48" transform="rotate(6 115 52)" />
+        <polygon points="122,100 117,107 126,106" fill="#98bb9f" />
+        <!-- Lavender (center front) -->
+        <ellipse cx="86" cy="52" rx="30" ry="37" fill="#cfc4e8" stroke="#b3a4d3" stroke-width="1.5" />
+        <ellipse cx="75" cy="36" rx="6.5" ry="12" fill="#ffffff" opacity="0.5" transform="rotate(-14 75 36)" />
+        <polygon points="86,89 82,96 90,96" fill="#b3a4d3" />
+      </g>
+
+      <!-- Birthday Cake (2-tier pink & cream with 3 lit striped candles) -->
+      <g id="sticker-cake">
+        <!-- Golden scalloped plate -->
+        <ellipse cx="90" cy="148" rx="74" ry="14" fill="#e6ba64" stroke="#c39239" stroke-width="2" />
+        <ellipse cx="90" cy="145" rx="64" ry="10" fill="#f7da92" />
+        <!-- Bottom Tier -->
+        <path d="M32 104 L148 104 L148 142 C148 150, 32 150, 32 142 Z" fill="#f8d2dc" stroke="#de9fb0" stroke-width="1.8" />
+        <!-- Pink frosting drips on bottom tier -->
+        <path d="M32 104 L148 104 L148 117 C140 124, 132 114, 124 120 C116 126, 108 115, 100 121 C92 127, 84 115, 76 121 C68 127, 60 115, 52 120 C44 125, 38 116, 32 118 Z" fill="#f289ab" />
+        <!-- Bottom scalloped cream piping -->
+        <g fill="#fff8f2" stroke="#ebd4c8" stroke-width="1">
+          <circle cx="40" cy="142" r="7" /><circle cx="54" cy="145" r="7" /><circle cx="68" cy="147" r="7" />
+          <circle cx="82" cy="148" r="7" /><circle cx="98" cy="148" r="7" /><circle cx="112" cy="147" r="7" />
+          <circle cx="126" cy="145" r="7" /><circle cx="140" cy="142" r="7" />
+        </g>
+        <!-- Top Tier -->
+        <path d="M50 70 L130 70 L130 104 C130 110, 50 110, 50 104 Z" fill="#fff3e6" stroke="#e4c8b4" stroke-width="1.8" />
+        <!-- Pink frosting top + drips -->
+        <ellipse cx="90" cy="70" rx="40" ry="9" fill="#f497b6" />
+        <path d="M50 70 L130 70 L130 82 C123 89, 117 79, 110 85 C103 91, 97 80, 90 86 C83 91, 77 80, 70 85 C63 90, 56 80, 50 83 Z" fill="#f497b6" />
+        <!-- Sprinkles -->
+        <rect x="64" y="72" width="6" height="2.4" rx="1.2" fill="#ffe169" transform="rotate(-20 64 72)" />
+        <rect x="82" y="75" width="6" height="2.4" rx="1.2" fill="#7fd1ae" transform="rotate(24 82 75)" />
+        <rect x="102" y="73" width="6" height="2.4" rx="1.2" fill="#89c4f4" transform="rotate(-15 102 73)" />
+        <rect x="115" y="75" width="6" height="2.4" rx="1.2" fill="#ffe169" transform="rotate(18 115 75)" />
+        <circle cx="58" cy="130" r="2.5" fill="#ffe169" />
+        <circle cx="90" cy="133" r="2.5" fill="#89c4f4" />
+        <circle cx="122" cy="130" r="2.5" fill="#7fd1ae" />
+        <!-- 3 Striped Candles -->
+        <!-- Left candle (pink) -->
+        <rect x="64" y="38" width="9" height="31" rx="2" fill="#ff8ab3" stroke="#d8618c" stroke-width="1.2" />
+        <path d="M64 46 L73 42 M64 55 L73 51 M64 64 L73 60" stroke="#ffffff" stroke-width="2" />
+        <!-- Middle candle (yellow) -->
+        <rect x="85.5" y="32" width="9" height="36" rx="2" fill="#ffd966" stroke="#d9a628" stroke-width="1.2" />
+        <path d="M85.5 41 L94.5 37 M85.5 50 L94.5 46 M85.5 59 L94.5 55" stroke="#ffffff" stroke-width="2" />
+        <!-- Right candle (pink) -->
+        <rect x="107" y="38" width="9" height="31" rx="2" fill="#ff8ab3" stroke="#d8618c" stroke-width="1.2" />
+        <path d="M107 46 L116 42 M107 55 L116 51 M107 64 L116 60" stroke="#ffffff" stroke-width="2" />
+        <!-- Flickering Flames -->
+        <g class="candle-flame flame-1">
+          <path d="M68.5 18 C73 25, 74 32, 68.5 36 C63 32, 64 25, 68.5 18 Z" fill="#ff9e2c" />
+          <path d="M68.5 24 C71 28, 71 33, 68.5 35 C66 33, 66 28, 68.5 24 Z" fill="#fff27a" />
+        </g>
+        <g class="candle-flame flame-2">
+          <path d="M90 11 C95 18, 96 26, 90 30 C84 26, 85 18, 90 11 Z" fill="#ff9e2c" />
+          <path d="M90 18 C92.5 22, 92.5 27, 90 29 C87.5 27, 87.5 22, 90 18 Z" fill="#fff27a" />
+        </g>
+        <g class="candle-flame flame-3">
+          <path d="M111.5 18 C116 25, 117 32, 111.5 36 C106 32, 107 25, 111.5 18 Z" fill="#ff9e2c" />
+          <path d="M111.5 24 C114 28, 114 33, 111.5 35 C109 33, 109 28, 111.5 24 Z" fill="#fff27a" />
+        </g>
+      </g>
+
+      <!-- Party Hat Sticker -->
+      <g id="sticker-party-hat">
+        <polygon points="50,18 14,104 86,104" fill="#f7a9c4" stroke="#d97a9b" stroke-width="2" stroke-linejoin="round" />
+        <!-- Polka dots -->
+        <circle cx="50" cy="48" r="5" fill="#fff5f8" />
+        <circle cx="38" cy="70" r="5.5" fill="#ffe07d" />
+        <circle cx="62" cy="72" r="5" fill="#fff5f8" />
+        <circle cx="29" cy="91" r="5" fill="#fff5f8" />
+        <circle cx="52" cy="90" r="5.5" fill="#9cd3f5" />
+        <circle cx="72" cy="91" r="5" fill="#ffe07d" />
+        <!-- Ruffled trim -->
+        <g fill="#fff7f9" stroke="#e4a9be" stroke-width="1.3">
+          <circle cx="18" cy="105" r="7" /><circle cx="31" cy="107" r="7.5" /><circle cx="44" cy="108" r="7.5" />
+          <circle cx="57" cy="108" r="7.5" /><circle cx="70" cy="107" r="7.5" /><circle cx="82" cy="105" r="7" />
+        </g>
+        <!-- Fluffy red pom-pom -->
+        <g fill="#e6455d" stroke="#c32d45" stroke-width="1.2">
+          <circle cx="50" cy="16" r="10" />
+          <circle cx="43" cy="13" r="5.5" /><circle cx="57" cy="13" r="5.5" />
+          <circle cx="46" cy="22" r="5" /><circle cx="54" cy="22" r="5" />
+        </g>
+      </g>
+
+      <!-- Pink Satin Ribbon Bow -->
+      <g id="sticker-ribbon-bow">
+        <!-- Tails -->
+        <path d="M52 54 C42 74, 30 92, 20 106 L34 102 L40 112 C48 94, 54 74, 58 58 Z" fill="#ec83a8" stroke="#c95d84" stroke-width="1.5" />
+        <path d="M62 54 C72 74, 84 92, 96 106 L82 102 L76 112 C68 94, 62 74, 56 58 Z" fill="#f398b8" stroke="#c95d84" stroke-width="1.5" />
+        <!-- Loops -->
+        <path d="M55 48 C34 22, 10 26, 14 48 C18 68, 42 62, 55 52 Z" fill="#f7a8c4" stroke="#c95d84" stroke-width="1.6" />
+        <path d="M59 48 C80 22, 104 26, 100 48 C96 68, 72 62, 59 52 Z" fill="#f7a8c4" stroke="#c95d84" stroke-width="1.6" />
+        <!-- Inner loop shading -->
+        <path d="M50 49 C36 38, 24 41, 27 49 C30 56, 42 54, 50 51 Z" fill="#df7499" opacity="0.6" />
+        <path d="M64 49 C78 38, 90 41, 87 49 C84 56, 72 54, 64 51 Z" fill="#df7499" opacity="0.6" />
+        <!-- Center knot -->
+        <rect x="49" y="42" width="16" height="16" rx="6" fill="#ee81a7" stroke="#c95d84" stroke-width="1.6" />
+      </g>
+
+      <!-- Pink Pennant Bunting (4 triangular flags) -->
+      <g id="sticker-bunting">
+        <path d="M4 6 Q90 22, 176 6" stroke="#b98a98" stroke-width="2" fill="none" />
+        <polygon points="16,10 48,14 29,46" fill="#f8a7c4" stroke="#dc80a0" stroke-width="1.3" />
+        <polygon points="56,15 88,16 71,50" fill="#fbd1df" stroke="#dc80a0" stroke-width="1.3" />
+        <polygon points="94,16 126,15 111,50" fill="#f48eb2" stroke="#dc80a0" stroke-width="1.3" />
+        <polygon points="132,14 164,10 151,46" fill="#fbd1df" stroke="#dc80a0" stroke-width="1.3" />
+      </g>
+
+      <!-- 3 Glossy Hot-Pink Balloons -->
+      <g id="sticker-hot-pink-balloons">
+        <path d="M42 86 C48 112, 58 130, 68 152" stroke="#ad6f88" stroke-width="1.5" fill="none" />
+        <path d="M74 78 C72 108, 70 128, 68 152" stroke="#ad6f88" stroke-width="1.5" fill="none" />
+        <path d="M106 88 C94 114, 80 132, 68 152" stroke="#ad6f88" stroke-width="1.5" fill="none" />
+        <ellipse cx="40" cy="54" rx="23" ry="29" fill="url(#hotPinkBalloon)" transform="rotate(-14 40 54)" />
+        <ellipse cx="32" cy="42" rx="5" ry="9" fill="#ffffff" opacity="0.55" transform="rotate(-18 32 42)" />
+        <ellipse cx="106" cy="56" rx="23" ry="29" fill="url(#hotPinkBalloon)" transform="rotate(14 106 56)" />
+        <ellipse cx="98" cy="44" rx="5" ry="9" fill="#ffffff" opacity="0.55" transform="rotate(6 98 44)" />
+        <ellipse cx="74" cy="44" rx="26" ry="32" fill="url(#hotPinkBalloon)" />
+        <ellipse cx="64" cy="30" rx="5.5" ry="10" fill="#ffffff" opacity="0.6" transform="rotate(-14 64 30)" />
+      </g>
+
+      <!-- Cute Teddy Bear Holding Mini Blue Cake -->
+      <g id="sticker-teddy">
+        <!-- Ears -->
+        <circle cx="42" cy="44" r="14" fill="#c68f5c" stroke="#9b6a3e" stroke-width="1.8" />
+        <circle cx="42" cy="44" r="7" fill="#e6b88e" />
+        <circle cx="98" cy="44" r="14" fill="#c68f5c" stroke="#9b6a3e" stroke-width="1.8" />
+        <circle cx="98" cy="44" r="7" fill="#e6b88e" />
+        <!-- Blue Striped Party Hat -->
+        <polygon points="70,6 52,38 88,38" fill="#89c4eb" stroke="#5c98c2" stroke-width="1.6" stroke-linejoin="round" />
+        <path d="M58 28 L82 28 M63 18 L77 18" stroke="#ffffff" stroke-width="2.5" />
+        <circle cx="70" cy="6" r="5" fill="#ffd966" stroke="#d9a628" stroke-width="1" />
+        <!-- Body -->
+        <ellipse cx="70" cy="112" rx="34" ry="34" fill="#c68f5c" stroke="#9b6a3e" stroke-width="1.8" />
+        <ellipse cx="70" cy="114" rx="20" ry="21" fill="#e6b88e" />
+        <!-- Head -->
+        <ellipse cx="70" cy="64" rx="30" ry="27" fill="#c68f5c" stroke="#9b6a3e" stroke-width="1.8" />
+        <!-- Snout -->
+        <ellipse cx="70" cy="72" rx="13" ry="10" fill="#f1d3b5" />
+        <ellipse cx="70" cy="68" rx="4.5" ry="3.2" fill="#4f331d" />
+        <path d="M65 75 Q70 79, 75 75" stroke="#4f331d" stroke-width="1.6" fill="none" stroke-linecap="round" />
+        <!-- Eyes & Blush -->
+        <circle cx="57" cy="59" r="3.2" fill="#2d1c10" />
+        <circle cx="58" cy="58" r="1" fill="#ffffff" />
+        <circle cx="83" cy="59" r="3.2" fill="#2d1c10" />
+        <circle cx="84" cy="58" r="1" fill="#ffffff" />
+        <ellipse cx="49" cy="67" rx="4.5" ry="2.8" fill="#f29cb0" opacity="0.7" />
+        <ellipse cx="91" cy="67" rx="4.5" ry="2.8" fill="#f29cb0" opacity="0.7" />
+        <!-- Feet -->
+        <ellipse cx="46" cy="139" rx="13" ry="9" fill="#c68f5c" stroke="#9b6a3e" stroke-width="1.6" />
+        <ellipse cx="94" cy="139" rx="13" ry="9" fill="#c68f5c" stroke="#9b6a3e" stroke-width="1.6" />
+        <!-- Mini Blue Cake held in paws -->
+        <rect x="49" y="96" width="42" height="24" rx="4" fill="#92ccf0" stroke="#649fc7" stroke-width="1.6" />
+        <path d="M49 98 C54 105, 60 98, 65 104 C70 109, 75 98, 80 104 C85 108, 88 100, 91 102 L91 96 L49 96 Z" fill="#ffffff" />
+        <rect x="68" y="83" width="4" height="13" rx="1" fill="#ff8ab3" />
+        <path d="M70 74 C73 78, 73 82, 70 84 C67 82, 67 78, 70 74 Z" fill="#ffae33" />
+        <!-- Paws hugging cake -->
+        <ellipse cx="44" cy="108" rx="10" ry="8" fill="#c68f5c" stroke="#9b6a3e" stroke-width="1.6" />
+        <ellipse cx="96" cy="108" rx="10" ry="8" fill="#c68f5c" stroke="#9b6a3e" stroke-width="1.6" />
+      </g>
+    </defs>
+  </svg>
+
+  <!-- Confetti Canvas (Stage 5 celebration) -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <main class="app-shell">
+    <!-- ==================== STAGES 1 & 2: MAILBOX & EMERGING ENVELOPE ==================== -->
+    <section class="scene scene-mailbox" aria-label="Поштова скринька">
+      <h1 class="mailbox-heading">Ти отримав лист!</h1>
+
+      <div class="mailbox-assembly">
+        <!-- Stage 1 Top-Left Curved Arrow -->
+        <div class="arrow-cue arrow-s1-tl" aria-hidden="true">
+          <svg viewBox="0 0 210 100" fill="none">
+            <path d="M18 32 C68 6, 138 14, 194 64" stroke="#2a2222" stroke-width="2.6" stroke-linecap="round" />
+            <path d="M178 65 L196 66 L190 48" stroke="#2a2222" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span class="arrow-label arrow-label-s1-tl">Натисни</span>
+        </div>
+
+        <!-- Stage 1 Bottom-Right Curved Arrow -->
+        <div class="arrow-cue arrow-s1-br" aria-hidden="true">
+          <svg viewBox="0 0 210 100" fill="none">
+            <path d="M192 68 C142 94, 72 86, 16 36" stroke="#2a2222" stroke-width="2.6" stroke-linecap="round" />
+            <path d="M32 35 L14 34 L20 52" stroke="#2a2222" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span class="arrow-label arrow-label-s1-br">Натисни</span>
+        </div>
+
+        <!-- Stage 2 Left Curved Arrow with curved text -->
+        <div class="arrow-cue arrow-s2-left" aria-hidden="true">
+          <svg viewBox="0 0 200 175" fill="none">
+            <defs>
+              <path id="s2TextArc" d="M36 22 C44 82, 82 126, 152 142" />
+            </defs>
+            <path d="M26 30 C32 96, 78 142, 166 154" stroke="#2a2222" stroke-width="2.6" stroke-linecap="round" />
+            <path d="M152 142 L169 155 L150 163" stroke="#2a2222" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+            <text class="svg-arrow-text" dy="-12">
+              <textPath href="#s2TextArc" startOffset="20%">Натисни</textPath>
+            </text>
+          </svg>
+        </div>
+
+        <!-- Silver Metallic Mail Slot -->
+        <button
+          type="button"
+          id="btn-mailslot"
+          class="mailslot-plate"
+          aria-label="Натисни на поштову скриньку, щоб дістати лист"
+        >
+          <span class="mailslot-inner-bevel">
+            <span class="mailslot-mouth"></span>
+          </span>
+        </button>
+
+        <!-- Masked Envelope Drop Zone aligned to the mouth line -->
+        <div class="slot-envelope-mask">
+          <button
+            type="button"
+            id="btn-closed-envelope"
+            class="closed-envelope"
+            aria-label="Натисни на конверт, щоб відкрити лист"
+          >
+            <svg viewBox="0 0 420 292" class="closed-envelope-svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="envCrimson" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#8b0c11" />
+                  <stop offset="55%" stop-color="#76080c" />
+                  <stop offset="100%" stop-color="#5d0508" />
+                </linearGradient>
+                <linearGradient id="envFlapTop" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#960f15" />
+                  <stop offset="100%" stop-color="#72080c" />
+                </linearGradient>
+                <filter id="flapShadow" x="-10%" y="-10%" width="120%" height="130%">
+                  <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#2a0204" flood-opacity="0.45" />
+                </filter>
+              </defs>
+              <!-- Cuter Envelope Body: flush top edge at y=0, soft 18px rounded bottom corners -->
+              <path
+                d="M 6,0 L 414,0 L 414,266 Q 414,284 396,284 L 24,284 Q 6,284 6,266 Z"
+                fill="url(#envCrimson)"
+              />
+              <!-- Soft Rounded Bottom Fold -->
+              <path
+                d="M 10,278 L 192,146 Q 210,132 228,146 L 410,278 Q 404,284 396,284 L 24,284 Q 16,284 10,278 Z"
+                fill="#68060a"
+                opacity="0.65"
+              />
+              <line x1="14" y1="274" x2="162" y2="166" stroke="#4c0407" stroke-width="1.5" stroke-linecap="round" opacity="0.6" />
+              <line x1="406" y1="274" x2="258" y2="166" stroke="#4c0407" stroke-width="1.5" stroke-linecap="round" opacity="0.6" />
+              <!-- Closed Top Flap with soft rounded apex -->
+              <path
+                d="M 6,0 L 414,0 L 230,154 Q 210,170 190,154 Z"
+                fill="url(#envFlapTop)"
+                filter="url(#flapShadow)"
+              />
+              <!-- Gold 3D Wax Seal with Calligraphic Initials І Ш -->
+              <g class="wax-seal" transform="translate(210, 158)">
+                <path
+                  d="M0,-35 C8,-36 17,-32 23,-26 C30,-20 36,-11 35,-2 C37,8 32,18 25,24 C19,31 9,36 -1,35 C-11,36 -21,32 -27,24 C-33,17 -37,6 -34,-3 C-36,-12 -31,-21 -24,-27 C-17,-33 -8,-37 0,-35 Z"
+                  fill="url(#waxGoldOuter)"
+                  stroke="#744406"
+                  stroke-width="1.4"
+                />
+                <circle cx="0" cy="0" r="25" fill="url(#waxGoldInner)" stroke="#9a6010" stroke-width="2" />
+                <circle cx="0" cy="0" r="21.5" fill="none" stroke="#fce290" stroke-width="1" opacity="0.65" />
+                <!-- Shadow Layer (3D embossed І Ш) -->
+                <g transform="translate(0.9, 1.0)" fill="none" stroke="#6d3d06" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.58">
+                  <path d="M -13,-9.5 C -10.5,-10 -8.5,-10 -7.5,-9.5 M -10.2,-9.5 C -10.5,-3 -10.8,3 -11,9.5 M -13.5,9.5 C -11,10 -8.5,10 -7.5,9.5" />
+                  <path d="M -2.5,-9.5 L -1,-9.5 M -1.8,-9.5 C -2,-2 -2,4 -2,7 Q -2,9.8 1,9.8 L 12,9.8 Q 14.5,9.8 14.5,7 C 14.5,3 14.7,-3 14.8,-9.5 M 13.5,-9.5 L 15.8,-9.5 M 6.4,-9.5 C 6.4,-3 6.3,3 6.3,9.5 M 5,-9.5 L 7.6,-9.5" />
+                </g>
+                <!-- Highlight Layer (3D embossed І Ш) -->
+                <g fill="none" stroke="#ffe9a1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M -13,-9.5 C -10.5,-10 -8.5,-10 -7.5,-9.5 M -10.2,-9.5 C -10.5,-3 -10.8,3 -11,9.5 M -13.5,9.5 C -11,10 -8.5,10 -7.5,9.5" />
+                  <path d="M -2.5,-9.5 L -1,-9.5 M -1.8,-9.5 C -2,-2 -2,4 -2,7 Q -2,9.8 1,9.8 L 12,9.8 Q 14.5,9.8 14.5,7 C 14.5,3 14.7,-3 14.8,-9.5 M 13.5,-9.5 L 15.8,-9.5 M 6.4,-9.5 C 6.4,-3 6.3,3 6.3,9.5 M 5,-9.5 L 7.6,-9.5" />
+                </g>
+              </g>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== STAGES 3 & 4: OPEN ENVELOPE & EMERGING CARD ==================== -->
+    <section class="scene scene-open-envelope" aria-label="Відкритий конверт з листівкою">
+      <div class="open-envelope-stage">
+        <!-- Interactive Open Envelope Wrapper -->
+        <button
+          type="button"
+          id="btn-open-envelope"
+          class="open-envelope-box"
+          aria-label="Натисни на листівку в конверті, щоб дістати її повністю"
+        >
+          <!-- Layer 1: Back Open Triangular Flap (rounded apex) + Dark Interior -->
+          <div class="env-back-layer" aria-hidden="true">
+            <svg viewBox="0 0 460 440" class="env-back-svg">
+              <!-- Open Top Flap with soft rounded shoulders & apex -->
+              <path
+                d="M 10,164 Q 10,152 22,144 L 208,20 Q 230,6 252,20 L 438,144 Q 450,152 450,164 Z"
+                fill="#7c0a0e"
+                stroke="#620609"
+                stroke-width="1.5"
+                stroke-linejoin="round"
+              />
+              <!-- Inner Pocket Back Wall with soft 18px corners -->
+              <rect x="10" y="156" width="440" height="274" rx="18" fill="#540508" />
+            </svg>
+          </div>
+
+          <!-- Layer 2: Tucked Stage 4 Balloons + Emerging Card + Peeking Photos (clipped inside pocket) -->
+          <div class="env-pocket-clip" aria-hidden="true">
+            <!-- Stage 4 Pastel Balloons tucked inside envelope pocket behind card -->
+            <div class="s4-balloon-wrap s4-balloons-left-wrap">
+              <svg class="s4-balloon-svg" viewBox="0 0 170 185">
+                <use href="#sticker-balloons-a" />
+              </svg>
+            </div>
+            <div class="s4-balloon-wrap s4-balloons-right-wrap">
+              <svg class="s4-balloon-svg s4-balloon-svg-right" viewBox="0 0 170 185">
+                <use href="#sticker-balloons-b" />
+              </svg>
+            </div>
+
+            <div class="emerging-card-group">
+              <!-- Peeking Photo Left (Stage 3 & 4: photo-5) -->
+              <div class="peek-polaroid peek-left">
+                <img src="assets/photos/photo-5.jpg" alt="" />
+              </div>
+              <!-- Peeking Photo Far Right (Stage 3 & 4: photo-3) -->
+              <div class="peek-polaroid peek-right-far">
+                <img src="assets/photos/photo-3.jpg" alt="" />
+              </div>
+
+              <!-- Emerging Warm Cream Greeting Card -->
+              <div class="emerging-card">
+                <div class="emerging-card-title">З днем народження!!!</div>
+                <p class="emerging-card-text">
+                  Бажаю, щоб гарний настрій був цілий рік, щоб у школі все було супер! Бажаю, щоб ти добре обдумував свої бажання, але щоб усі вони збувалися!
+                </p>
+                <p class="emerging-card-text">
+                  Також бажаю обрати правильний шлях і вступити до університету, який буде в безпечному місці...
+                </p>
+              </div>
+
+              <!-- Peeking Photo Center-Right (Stage 3 & 4: photo-6 bus duo — both faces clear!) -->
+              <div class="peek-polaroid peek-center-right">
+                <img src="assets/photos/photo-6.jpg" alt="" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Layer 3: Front V-Shaped Folded Flaps (soft rounded corners & apex) -->
+          <div class="env-front-layer" aria-hidden="true">
+            <svg viewBox="0 0 460 272" class="env-front-svg">
+              <defs>
+                <linearGradient id="frontLeftFlap" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#8e0d12" />
+                  <stop offset="100%" stop-color="#76090d" />
+                </linearGradient>
+                <linearGradient id="frontRightFlap" x1="100%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#8b0c11" />
+                  <stop offset="100%" stop-color="#73080c" />
+                </linearGradient>
+                <linearGradient id="frontBottomFlap" x1="0%" y1="100%" x2="0%" y2="0%">
+                  <stop offset="0%" stop-color="#7d090d" />
+                  <stop offset="100%" stop-color="#69060a" />
+                </linearGradient>
+              </defs>
+              <!-- Left rounded flap -->
+              <path
+                d="M 10,10 Q 10,2 18,7 L 230,152 L 24,270 Q 10,270 10,252 Z"
+                fill="url(#frontLeftFlap)"
+              />
+              <!-- Right rounded flap -->
+              <path
+                d="M 450,10 Q 450,2 442,7 L 230,152 L 436,270 Q 450,270 450,252 Z"
+                fill="url(#frontRightFlap)"
+              />
+              <!-- Bottom flap with soft rounded center apex & outer bottom corners -->
+              <path
+                d="M 12,262 L 210,130 Q 230,116 250,130 L 448,262 Q 444,270 432,270 L 28,270 Q 16,270 12,262 Z"
+                fill="url(#frontBottomFlap)"
+              />
+              <!-- Soft Fold Seam Lines -->
+              <path
+                d="M 15,260 L 210,130 Q 230,116 250,130 L 445,260"
+                fill="none"
+                stroke="#4f0407"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                opacity="0.7"
+              />
+              <line x1="16" y1="8" x2="195" y2="128" stroke="#a6181e" stroke-width="1" stroke-linecap="round" opacity="0.35" />
+              <line x1="444" y1="8" x2="265" y2="128" stroke="#a6181e" stroke-width="1" stroke-linecap="round" opacity="0.35" />
+            </svg>
+          </div>
+        </button>
+
+        <!-- Stage 4 Birthday Cake Sticker (bottom-right of envelope) -->
+        <svg class="s4-sticker s4-cake" viewBox="0 0 180 165" aria-hidden="true">
+          <use href="#sticker-cake" />
+        </svg>
+
+        <!-- Stage 3 Bottom-Right Arrow -->
+        <div class="arrow-cue arrow-s3-br" aria-hidden="true">
+          <svg viewBox="0 0 210 120" fill="none">
+            <defs>
+              <path id="s3TextArc" d="M62 42 C108 50, 152 64, 192 84" />
+            </defs>
+            <path d="M192 94 C150 66, 94 46, 18 32" stroke="#2a2222" stroke-width="2.6" stroke-linecap="round" />
+            <path d="M34 24 L16 31 L30 45" stroke="#2a2222" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+            <text class="svg-arrow-text" dy="-14">
+              <textPath href="#s3TextArc" startOffset="22%">Натисни</textPath>
+            </text>
+          </svg>
+        </div>
+
+        <!-- Stage 4 Left Curved Arrow -->
+        <div class="arrow-cue arrow-s4-left" aria-hidden="true">
+          <svg viewBox="0 0 200 175" fill="none">
+            <defs>
+              <path id="s4TextArc" d="M36 22 C44 82, 82 126, 152 142" />
+            </defs>
+            <path d="M26 30 C32 96, 78 142, 166 154" stroke="#2a2222" stroke-width="2.6" stroke-linecap="round" />
+            <path d="M152 142 L169 155 L150 163" stroke="#2a2222" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+            <text class="svg-arrow-text" dy="-12">
+              <textPath href="#s4TextArc" startOffset="20%">Натисни</textPath>
+            </text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== STAGE 5: FINAL BIRTHDAY LETTER COLLAGE ==================== -->
+    <section class="scene scene-final-letter" aria-label="Вітальна листівка з фотографіями">
+      <div class="collage-layout">
+        <!-- LEFT COLUMN (3 Polaroids) -->
+        <div class="collage-col collage-col-left">
+          <!-- 1. Top-Left: photo-4 (solo grey sweater) + Pastel Balloons B -->
+          <figure class="polaroid polaroid-tl">
+            <div class="polaroid-frame">
+              <img src="assets/photos/photo-4.jpg" alt="Святкове селфі у сірому светрі" />
+            </div>
+            <svg class="s5-sticker sticker-tl-balloons" viewBox="0 0 170 185" aria-hidden="true">
+              <use href="#sticker-balloons-b" />
+            </svg>
+          </figure>
+
+          <!-- 2. Middle-Left: photo-3 (family + bike by lake) -->
+          <figure class="polaroid polaroid-ml">
+            <div class="polaroid-frame">
+              <img src="assets/photos/photo-3.jpg" alt="Сімейна прогулянка біля озера з велосипедом" />
+            </div>
+          </figure>
+
+          <!-- 3. Bottom-Left: photo-5 (family playing on bed) + Pink Satin Ribbon Bow -->
+          <figure class="polaroid polaroid-bl">
+            <div class="polaroid-frame">
+              <img src="assets/photos/photo-5.jpg" alt="Сімейний вечір за грою вдома" />
+            </div>
+            <svg class="s5-sticker sticker-bl-bow" viewBox="0 0 115 118" aria-hidden="true">
+              <use href="#sticker-ribbon-bow" />
+            </svg>
+          </figure>
+        </div>
+
+        <!-- CENTER COLUMN (Birthday Letter Sheet) -->
+        <article class="letter-sheet-wrapper">
+          <!-- Sticker 1: Party Hat top-left of letter card -->
+          <svg class="s5-sticker sticker-card-hat" viewBox="0 0 100 120" aria-hidden="true">
+            <use href="#sticker-party-hat" />
+          </svg>
+
+          <!-- Sticker 2: Pastel Balloons A top-right of letter card -->
+          <svg class="s5-sticker sticker-card-balloons" viewBox="0 0 170 185" aria-hidden="true">
+            <use href="#sticker-balloons-a" />
+          </svg>
+
+          <div class="letter-sheet">
+            <h2 class="letter-title">З днем народження!!!</h2>
+            <div class="letter-body">
+              <p>Бажаю, щоб гарний настрій був цілий рік, щоб у школі все було супер! Бажаю, щоб ти добре обдумував свої бажання, але щоб усі вони збувалися!</p>
+              <p>Також бажаю обрати правильний шлях і вступити до університету, який буде в безпечному місці, щоб ти отримав круте студентське життя!</p>
+              <p>Бажаю, щоб через рік ти нарешті чогось захотів і можна було б зробити тобі крутий подарунок.</p>
+              <p>Ну і, звичайно, бажаю тобі слухняних батьків!</p>
+              <p class="letter-closing">З днем народження!!!</p>
+            </div>
+          </div>
+
+          <!-- Sticker 7: Birthday Cake bottom-right of letter card -->
+          <svg class="s5-sticker sticker-card-cake" viewBox="0 0 180 165" aria-hidden="true">
+            <use href="#sticker-cake" />
+          </svg>
+        </article>
+
+        <!-- RIGHT COLUMN (4 Polaroids in diagonal zig-zag scrapbook cluster) -->
+        <div class="collage-col collage-col-right">
+          <!-- 4. Top-Right Left: photo-1 (sunglasses duo) + Pink Pennant Bunting -->
+          <figure class="polaroid polaroid-tr">
+            <div class="polaroid-frame">
+              <img src="assets/photos/photo-1.jpg" alt="Спільне фото у стильних окулярах" />
+            </div>
+            <svg class="s5-sticker sticker-tr-bunting" viewBox="0 0 180 56" aria-hidden="true">
+              <use href="#sticker-bunting" />
+            </svg>
+          </figure>
+
+          <!-- 5. Top-Right Right: photo-6 (girl & boy on bus) + 3 Glossy Hot-Pink Balloons -->
+          <figure class="polaroid polaroid-tr2">
+            <div class="polaroid-frame">
+              <img src="assets/photos/photo-6.jpg" alt="Спільна поїздка разом" />
+            </div>
+            <svg class="s5-sticker sticker-mr-pink-balloons" viewBox="0 0 145 160" aria-hidden="true">
+              <use href="#sticker-hot-pink-balloons" />
+            </svg>
+          </figure>
+
+          <!-- 6. Middle-Right: photo-2 (piggyback) -->
+          <figure class="polaroid polaroid-mr">
+            <div class="polaroid-frame">
+              <img src="assets/photos/photo-2.jpg" alt="Веселе сімейне фото вдома" />
+            </div>
+          </figure>
+
+          <!-- 7. Bottom-Right: photo-7 (boy warming hands over glowing fire) + Teddy Bear -->
+          <figure class="polaroid polaroid-br">
+            <div class="polaroid-frame">
+              <img src="assets/photos/photo-7.jpg" alt="Атмосферне фото біля вогню" />
+            </div>
+            <svg class="s5-sticker sticker-br-teddy" viewBox="0 0 140 155" aria-hidden="true">
+              <use href="#sticker-teddy" />
+            </svg>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Subtle Replay Button -->
+      <button type="button" id="btn-replay" class="replay-btn" aria-label="Почати спочатку">
+        ↺ Спочатку
+      </button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
